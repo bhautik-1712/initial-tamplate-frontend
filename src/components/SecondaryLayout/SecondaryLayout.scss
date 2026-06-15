@@ -1,0 +1,338 @@
+@use '../../assets/style/variables.scss' as *;
+
+@mixin flexBox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.card-action{
+    grid-column-gap: 6px;
+    grid-row-gap: 6px;
+    margin-bottom: 4px;
+    @media only screen and (min-width: 768px) {
+        grid-column-gap: 8px;
+    }
+    @media only screen and (min-width: 1200px) {
+        grid-column-gap: 10px;
+    }
+    @media only screen and (min-width: 1600px) {
+        grid-column-gap: 16px;
+    }
+    .link{
+        font-size: 14px;
+        line-height: 1;
+        color: $primary;
+        padding: 4px 8px;
+        gap: 2px;
+        border: 1px solid $mainBorder;
+        transition: all 0.4s;
+        cursor: pointer;
+        &:hover{
+            background: $primary;
+            border-color: $primary;
+            color: $white;
+            transition: all 0.4s;
+        }
+        @media only screen and (min-width: 640px) {
+            font-size: 16px;
+            line-height: 20px;
+            padding: 5px 10px;
+            gap: 4px;
+        }
+        &.delete{
+            color: $red;
+            &:hover{
+                background: $red;
+                border-color: $red;
+                color: $white;
+                i{
+                    color: $white;
+                    transition: all 0.4s;
+                }
+            }
+            i{
+                color: $red;
+                transition: all 0.4s;
+            }
+        }
+    }
+}
+.status-label{
+    gap: 6px;
+    .text{
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1;
+        color: $btnText;
+        text-transform: lowercase;
+        position: relative;
+        padding-left: 16px;
+        margin: 0;
+        @media only screen and (min-width: 640px) {
+            font-size: 16px;
+            padding-left: 24px;
+        }
+        @media only screen and (min-width: 1200px) {
+            font-size: 20px;
+            line-height: 24px;
+        }
+        &::before{
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            margin: auto;
+            left: 0;
+            width: 10px;
+            height: 10px;
+            border-radius: 100%;
+            @media only screen and (min-width: 640px) {
+                width: 16px;
+                height: 16px;
+            }
+        }
+    }
+    &.active-card{
+        .text{
+            &::before{
+                background: $green;
+            }
+        }
+    }
+    &.in-review-card{
+        .text{
+            &::before{
+                background: $tertiary;
+            }
+        }
+    }
+    &.rejected-card{
+        .text{
+            &::before{
+                background: $red;
+            }
+        }
+    }
+}
+.protected-main{
+    height: 100vh;
+    background: $LightCream;
+    overflow-y: auto;
+    scrollbar-color: rgba(253, 158, 85, 0.5) $dust;
+    scrollbar-width: thin;
+    &::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+    &::-webkit-scrollbar-thumb {
+        background-color: rgba(253, 158, 85, 0.5);
+    }
+    &::-webkit-scrollbar-track {
+        background-color: $dust;
+    }
+    .protected-content{
+        padding: 75px 16px 16px;
+        transition: all 0.6s;
+        &.content-collapse{
+            transition: all 0.6s;
+        }
+        @media only screen and (min-width: 640px) {
+            padding: 94px 20px 20px;
+        }
+        @media only screen and (min-width: 768px) {
+            padding: 100px 20px 20px;
+        }
+        @media only screen and (min-width: 1024px) {
+            padding: 102px 20px 20px 252px;
+            &.content-collapse{
+                padding-left: 92px;
+            }
+        }
+        @media only screen and (min-width: 1200px) {
+            padding: 112px 32px 32px 272px;
+            &.content-collapse{
+                padding-left: 96px;
+            }
+        }
+        @media only screen and (min-width: 1441px) {
+            padding: 112px 32px 32px 312px;
+            &.content-collapse{
+                padding-left: 114px;
+            }
+        }
+    }
+}
+.protected-content {
+    input,
+    textarea,
+    select {
+        background-color: $LightCream;
+        line-height: normal;
+        color: $darkGrey;
+    }
+    .input-group {
+        @media only screen and (min-width: 1024px) {
+            margin-bottom: 32px;
+        }
+    }
+}
+.protected-head {
+    @include flexBox;
+    flex-wrap: wrap;
+    background-color: $white;
+    padding: 16px 20px;
+    gap: 10px;
+    flex-wrap: wrap;
+    border-radius: .75rem;
+    h2 {
+        color: $primary;
+        font-size: 18px;
+        line-height: 22px;
+        margin: 0;
+    }
+    .dashboard-form-btn{
+        position: static;
+        @media only screen and (min-width: 1441px){
+            padding-left: 63px;
+            padding-right: 63px;
+        }
+
+    }
+}
+.price-select {
+    height: 43px;
+    border: 1px solid $mainBorder;
+    background-color: $LightCream;
+    position: relative;
+    display: flex;
+    align-items: center;
+    @media only screen and (min-width: 640px) {
+        margin-bottom: 0px;
+        height: 48px;
+    }
+    @media only screen and (min-width: 1200px) {
+        height: 50px;
+    }
+    input{
+        height: auto;
+        padding: 8px 15px;
+        @media only screen and (min-width: 1441px){
+            padding: 8px 20px;
+        }
+    }
+    .select-btn {
+        height: auto;
+        max-width: 80px;
+        border: none;
+        color: $primary;
+        padding: 5px 40px 5px 5px;
+        @media only screen and (min-width: 1441px) {
+            max-width: 100px;
+        }
+    }
+    input {
+        border: none;
+    }
+    .select-menu-list {
+        top: 0;
+        transform: translateY(85px);
+    }
+    &.active {
+        .select-menu-list {
+            transform: translateY(60px);
+        }
+    }
+}
+.dashboard-form-btn {
+    background-color: transparent;
+    border-color: $tertiary;
+    &:hover {
+        background-color: $primary;
+        border-color: $primary;
+    }
+}
+.users-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border: 1px solid $primary;
+    margin-bottom: 10px;
+    @media only screen and (min-width: 768px) {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 0px;
+    }
+    @media only screen and (min-width: 1200px) {
+        width: 120px;
+        height: 120px;
+    }
+    @media only screen and (min-width: 1600px) {
+        width: 160px;
+        height: 160px;
+    }
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 100%;
+    }
+}
+.label-group{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    padding-right: 10px;
+    @media (min-width: 1660px){
+        gap: 10px;
+        padding-right: 16px;
+    }
+    &::before{
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        margin: auto;
+        width: 1px;
+        height: 80%;
+        background-color: $lightGrey;
+    }
+    .label{
+        font-size: 14px;
+        margin: 0;
+        white-space: nowrap;
+        @media (min-width: 1660px){
+            font-size: 16px;
+        }
+    }
+}
+
+.react-select-menu {
+    .css-13cymwt-control,
+    .css-t3ipsp-control {
+        min-height: 44px;
+        border-radius: 5px;
+        min-width: 120px;
+        border-color: $mainText;
+        @media (min-width: 1660px){
+            min-height: 50px;
+        }
+    }
+    .css-1dimb5e-singleValue,
+    .css-r7ikz2-option,
+    .css-rs8ahr-option,
+    .css-5zq1nl-option {
+        font-size: 14px;
+        @media (min-width: 1660px){
+            font-size: 18px;
+        }
+    }
+    .css-1n6sfyn-MenuList,
+    .css-1n4zzjl-MenuList,
+    .css-1nmdiq5-menu,
+    .css-1kiduvf-MenuList,
+    .css-1jj59y3-MenuList2 {
+        border-radius: 5px;
+    }
+}

@@ -1,0 +1,206 @@
+@use '../../assets/style/variables.scss' as *;
+
+.img-or-video-box-wrapper {
+    position: relative;
+
+    input[type="file"] {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        display: block !important;
+        opacity: 0;
+        left: 0;
+        top: 0;
+        cursor: pointer;
+
+        &:focus+.event-image-box {
+            border: 1px solid $primary;
+        }
+    }
+}
+
+.event-image-box {
+    height: 120px;
+    background-color: $LightCream;
+    border: 1px dashed $mainBorder;
+    display: flex;
+    position: relative;
+    cursor: pointer;
+
+    @media only screen and (min-width: 1441px) {
+        height: 150px;
+    }
+
+    i {
+        margin-bottom: 10px;
+        font-size: 14px;
+        color: $primary;
+
+        @media only screen and (min-width: 1200px) {
+            font-size: 16px !important;
+        }
+    }
+
+    span {
+        display: block;
+        font-size: 18px;
+        line-height: 26px;
+        color: $primary;
+
+        @media only screen and (min-width: 1200px) {
+            font-size: 20px;
+        }
+
+        @media only screen and (min-width: 1441px) {
+            font-size: 22px;
+        }
+    }
+
+    input {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        left: 0;
+        top: 0;
+        cursor: pointer;
+
+    }
+}
+
+.event-images {
+    gap: 10px;
+
+    @media only screen and (min-width: 1441px) {
+        gap: 20px;
+    }
+
+    li {
+        width: calc(50% - 10px);
+        height: 170px;
+        overflow: hidden;
+        position: relative;
+        background-color: $LightCream;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        @media only screen and (max-width: 480px) {
+            width: 100%;
+        }
+
+        @media only screen and (min-width: 768px) {
+            width: calc(33.33% - 10px);
+        }
+
+        @media only screen and (min-width: 1200px) {
+            width: calc(50% - 10px);
+        }
+
+        @media only screen and (min-width: 1441px) {
+            width: calc(33.33% - 20px);
+        }
+
+        @media only screen and (min-width: 1600px) {
+            height: 200px;
+            width: calc(100% - 80%);
+        }
+
+        img {
+            object-fit: contain;
+            width: 100%;
+            height: 100%;
+        }
+
+        .event-image-box {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+
+            i {
+                font-size: 14px;
+            }
+
+            span {
+                font-size: 18px;
+            }
+        }
+
+        .event-video-box {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            position: relative;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            video {
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+
+}
+
+.event-images {
+    &.uploaded-event-images {
+        li {
+            border: 1px dashed $mainBorder;
+        }
+    }
+
+    li {
+        position: relative;
+
+        .delete-icon-btn {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            width: 17px;
+            height: 17px;
+            font-size: 18px !important;
+            color: $primary;
+            background-color: $white;
+            border-radius: 50%;
+            margin-bottom: 0;
+            cursor: pointer;
+            z-index: 2;
+            transition: 0.3s ease-in-out;
+
+            &:hover {
+                color: $tertiary;
+            }
+        }
+    }
+
+    .img-or-video-box-wrapper {
+        width: 100%;
+        height: 100%;
+
+        .event-image-box {
+            position: relative;
+
+            &::after {
+                content: '';
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                outline: 1px solid $primary;
+                opacity: 0;
+            }
+
+            &:focus-within::after {
+                opacity: 1;
+            }
+        }
+    }
+
+    &.uploaded-event-images {
+        margin-top: 10px;
+    }
+}

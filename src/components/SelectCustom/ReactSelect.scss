@@ -1,0 +1,196 @@
+@use '../../assets/style/variables.scss' as *;
+
+.react-select-menu {
+    .css-13cymwt-control,
+    .css-16xfy0z-control {
+        background-color: transparent;
+        border: 1px solid $grey-88;
+        border-radius: 8px;
+        font-size: 16px;
+        min-height: 44px;
+        cursor: pointer;
+        &:hover {
+            border-color: $grey-88;
+        }
+        @media only screen and (min-width: 640px) {
+            min-height: 50px;
+            font-size: 18px;
+        }
+        @media only screen and (min-width: 1441px) {
+            font-size: 20px;
+        }
+    }
+    .css-16xfy0z-control {
+        background-color: #f1f1f1;
+        border-color: #f1f1f1;
+    }
+    .css-t3ipsp-control {
+        background-color: transparent;
+        border: 1px solid $grey-88;
+        border-radius: 8px;
+        box-shadow: none;
+        cursor: pointer;
+        font-size: 16px;
+        min-height: 44px;
+        @media only screen and (min-width: 640px) {
+            min-height: 50px;
+            // font-size: 18px;
+        }
+        // @media only screen and (min-width: 1441px) {
+        //     font-size: 20px;
+        // }
+        &:focus-within {
+            border-color: $primary;
+            &:hover {
+                border-color: $primary;
+            }
+        }
+    }
+    .css-1fdsijx-ValueContainer {
+        padding: 0px 10px 0 10px;
+        @media only screen and (min-width: 640px) {
+            padding: 0px 10px 0 16px;
+        }
+        @media only screen and (min-width: 1441px) {
+            padding: 0px 10px 0 20px;
+        }
+    }
+    .css-t3ipsp-control:hover,
+    .css-t3ipsp-control:focus {
+        border-color: $grey-88;
+        background-color: transparent;
+    }
+    .css-t3ipsp-control:focus {
+        border-color: $primary;
+    }
+    .css-1jqq78o-placeholder {
+        font-size: 16px;
+        color: $mainText;
+        opacity: 0.5;
+        // @media only screen and (min-width: 640px) {
+        //     font-size: 18px;
+        // }
+        // @media only screen and (min-width: 1200px) {
+        //     font-size: 20px;
+        // }
+    }
+    .css-1dimb5e-singleValue {
+        padding: 3px 0;
+    }
+    .css-1dimb5e-singleValue,
+    .css-r7ikz2-option,
+    .css-rs8ahr-option,
+    .css-5zq1nl-option {
+        font-size: 16px;
+        color: $mainText;
+        // @media only screen and (min-width: 640px) {
+        //     font-size: 18px;
+        // }
+        // @media only screen and (min-width: 1200px) {
+        //     font-size: 20px;
+        // }
+    }
+    .css-rs8ahr-option,
+    .css-r7ikz2-option,
+    .css-5zq1nl-option {
+        padding: 4px 10px;
+        &:hover {
+            color: $white;
+        }
+        @media only screen and (min-width: 640px) {
+            padding: 6px 16px;
+        }
+        @media only screen and (min-width: 1441px) {
+            padding: 8px 20px;
+        }
+    }
+    .css-rs8ahr-option,
+    .css-5zq1nl-option {
+        color: $white;
+    }
+    .css-1u9des2-indicatorSeparator {
+        display: none;
+    }
+    .css-art2ul-ValueContainer2 {
+        padding: 2px 2px 2px 10px;
+        @media only screen and (min-width: 640px) {
+            padding: 2px 2px 2px 16px;
+        }
+        @media only screen and (min-width: 1441px) {
+            padding: 2px 0px 2px 20px;
+        }
+    }
+    .css-1n6sfyn-MenuList {
+        scrollbar-color: $primary $lightGrey;
+        scrollbar-width: thin;
+        &::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        }
+        &::-webkit-scrollbar-thumb {
+            background-color: $mainText;
+        }
+        &::-webkit-scrollbar-track {
+            background-color: $lightGrey;
+        }
+    }
+    .css-qbdosj-Input {
+        margin: 0;
+        padding-top: 0;
+        padding-bottom: 0;
+        font-size: 14px;
+        @media only screen and (min-width: 640px) {
+            font-size: 16px;
+        }
+        @media only screen and (min-width: 1600px) {
+            font-size: 22px;
+        }
+    }
+    .css-166bipr-Input {
+        padding: 0;
+        margin: 0;
+    }
+    .css-1xc3v61-indicatorContainer,
+    .css-15lsz6c-indicatorContainer {
+        padding-left: 0;
+        padding-right: 16px;
+        @media only screen and (min-width: 640px) {
+            padding-right: 20px;
+        }
+    }
+    .css-15lsz6c-indicatorContainer {
+        color: $primary;
+    }
+    .css-1jj59y3-MenuList2 {
+        z-index: 2;
+    }
+    .css-1nmdiq5-menu > div,
+    .css-1jj59y3-MenuList2 {
+        max-height: 240px;
+        border-radius: 12px;
+        overflow-y: auto;
+        scrollbar-color: $primary $lightGrey;
+        scrollbar-width: thin;
+        &::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        }
+        &::-webkit-scrollbar-thumb {
+            background-color: $mainText;
+        }
+        &::-webkit-scrollbar-track {
+            background-color: $lightGrey;
+        }
+    }
+    svg {
+        width: auto;
+        margin: 0;
+    }
+    .css-19bb58m {
+        margin: 0;
+        padding: 0;
+    }
+    input {
+        height: auto !important;
+    }
+}

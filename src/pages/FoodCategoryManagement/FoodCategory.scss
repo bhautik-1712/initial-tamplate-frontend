@@ -1,0 +1,231 @@
+@use '../../assets/style/variables.scss' as *;
+
+
+.view-testimonial{
+    .testimonial-profile-content{
+        .user-info {
+            padding: 20px;
+            column-gap: 20px;
+            position: relative;
+            flex-shrink: 0;
+            @media only screen and (min-width: 1441px) {
+                column-gap: 32px;
+            }
+
+            .users-content {
+                width: 100%;
+                @media only screen and (min-width: 640px) {
+                    max-width: 70%;
+                }
+                h3 {
+                    font-size: 22px;
+                    margin-bottom: 12px;
+                    @media only screen and (min-width: 768px) {
+                        font-size: 24px;
+                    }
+                    @media only screen and (min-width: 1600px) {
+                        margin-bottom: 16px;
+                    }
+                }
+                .email,
+                p,
+                span {
+                    font-size: 18px;
+                    line-height: 22px;
+                    color: $darkGrey;
+                    margin-bottom: 12px;
+                    @media only screen and (min-width: 768px) {
+                        font-size: 20px;
+                        line-height: 24px;
+                    }
+                    @media only screen and (min-width: 1600px) {
+                        font-size: 22px;
+                        line-height: 26px;
+                        margin-bottom: 16px;
+                    }
+                }
+                .type{
+                    color: $primary;
+                }
+                .birthdate {
+                    margin-bottom: 12px;
+                    @media only screen and (min-width: 1600px) {
+                        margin-bottom: 16px;
+                    }
+                    i {
+                        width: 24px;
+                        height: 24px;
+                        background-color: $primary;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border-radius: 50%;
+                        color: $white;
+                        font-size: 15px;
+                    }
+                    span {
+                        margin-bottom: 0;
+                        margin-left: 10px;
+                    }
+                }
+                .social-links {
+                    gap: 16px;
+                    li {
+                        a{
+                            column-gap: 5px;
+                            &:hover{
+                                span{
+                                    color: $tertiary;
+                                }
+                            }
+                        }
+                        span {
+                            margin-bottom: 0;
+                            line-height: initial;
+                            transition: 0.4s all;
+                        }
+                        i {
+                            color: $primary;
+                            font-size: 22px;
+                            @media only screen and (min-width: 1200px) {
+                                font-size: 24px;
+                            }
+                        }
+                    }
+                }
+            }
+            .account-edit-btn {
+                margin-top: 10px;
+                @media only screen and (min-width: 640px) {
+                    position: absolute;
+                    right: 20px;
+                    top: 20px;
+                    margin-top: 0;
+                }
+            }
+        }
+        .account-edit-btn {
+            padding: 8px 10px;
+            color: $primary;
+            display: inline-flex;
+            align-items: center;
+            border-color: $primary;
+            column-gap: 10px;
+            font-size: 16px;
+            position: relative;
+            @media only screen and (min-width: 640px) {
+                position: absolute;
+                right: 20px;
+                top: 20px;
+            }
+            @media only screen and (min-width: 1441px) {
+                padding: 13px 10px;
+                font-size: 18px;
+            }
+            @media only screen and (min-width: 1600px) {
+                font-size: 22px;
+            }
+            i {
+                font-size: 16px;
+                @media only screen and (min-width: 1200px) {
+                    font-size: 18px;
+                }
+                @media only screen and (min-width: 1600px) {
+                    font-size: 20px;
+                }
+            }
+            &:hover {
+                color: $white;
+                background-color: $primary;
+                border-color: $primary;
+                i {
+                    &::before {
+                        color: white;
+                        transition: all 0.4s;
+                    }
+                }
+            }
+        }
+        .common-content{
+            padding: 20px;
+            position: relative;
+        }
+        .wrap-title {
+            margin-bottom: 20px;
+        }
+        .content-title {
+            font-size: 20px;
+            line-height: 24px;
+        }
+    }
+}
+.food-category{
+    border: 2px solid $lightGrey;
+    border-radius: .50rem;
+    &:hover {
+        box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        cursor: pointer;
+        button > i{
+            display: block;
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            font-size: larger;
+            color: $darkGrey;
+            transition: all 0.4s;
+        }
+        position: relative;
+    }
+}
+
+.dropdown-body{
+    position: absolute;
+    top: 12%;
+    right: 5%;
+    border: 1px solid $mainBorder;
+    box-shadow: drop-shadow(0px 15px 30px rgba(0, 0, 0, 0.08));
+    background: $white;
+    min-width: 100px;
+    z-index: 2;
+    display: none;
+    border-radius: .75rem;
+    @media only screen and (min-width: 1441px){
+        min-width: 168px;
+    }
+    &.show{
+        display: block;
+    }
+    li{
+        a,.link{
+            font-size: 16px;
+            line-height: 20px;
+            padding: 10px 14px;
+            color: $btnText;
+            cursor: pointer;
+            gap: 6px;
+            transition: all 0.4s;
+            @media only screen and (min-width: 1441px){
+                padding: 14px;
+                gap: 10px;
+            }
+            &:hover{
+                background: $primary;
+                color: $white;
+                transition: all 0.4s;
+                border-radius: .75rem;
+                i{
+                    color: $white;
+                    transition: all 0.4s;
+                }
+            }
+            i{
+                font-size: 20px;
+                color: $primary;
+                transition: all 0.4s;
+                @media only screen and (min-width: 1441px){
+                    font-size: 24px;
+                }
+            }
+        }
+    }
+}

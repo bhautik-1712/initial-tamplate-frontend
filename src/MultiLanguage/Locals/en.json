@@ -1,0 +1,218 @@
+{
+  "translation": {
+    "AuthRoute": {
+      "Landing": {
+        "Dashboard": {
+          "1": "Total Users",
+          "2": "Home",
+          "3": "Total Topics",
+          "4": "Total Reports"
+        },
+        "Profile":{
+          "ChangePassword":{
+            "Title": "Change password",
+            "Button": {
+              "Title": "Update Password"
+            },
+            "fields": {
+              "NewPassword": {
+                "Title": "New Password",
+                "PlaceHolder": "Your New Password",
+                "Validation": {
+                  "Required": "Please enter password",
+                  "min": "Password must be 6 to 15 characters long."
+                }
+              },
+              "ConfirmPassword": {
+                "Title": "Confirm Password",
+                "PlaceHolder": "Your Confirm Password",
+                "Validation": {
+                  "Required": "Please enter confirm password",
+                  "min": "Password must be 6 to 15 characters long."
+                }
+              },
+              "CurrentPassword": {
+                "Title": "Current Password",
+                "PlaceHolder": "Your Current Password",
+                "Validation": {
+                  "Required": "Please enter current password",
+                  "min": "Password must be 6 to 15 characters long."
+                }
+              }  
+            }
+          },
+          "PersonalDetails":{
+            "fields": {
+              "FirstName": {
+                "Title": "First Name",
+                "PlaceHolder": "Your first name",
+                "Validation": {
+                  "Required": "Please enter first name"
+                }
+              },
+              "LastName": {
+                "Title": "Last Name",
+                "PlaceHolder": "Your last name",
+                "Validation": {
+                  "Required": "Please enter last name"
+                }
+              },
+              "Email": {
+                "Title": "Email Address",
+                "PlaceHolder": "Your Email",
+                "Validation": {
+                  "Required": "Please enter email",
+                  "url": "Please enter valid email"
+                }
+              }
+            },
+            "Title": "Personal Details",
+            "Button": {
+              "Title": "Save"
+            }
+          }
+        }
+      },
+      "UsersManagement":{
+        "TableHeader": {
+          "Image":"Image",
+          "FirstName":"First Name",
+          "LastName":"Last Name",
+          "Email":"Email Address",
+          "Following":"Following",
+          "Followers":"Followers",
+          "Action":"Action"
+        },
+        "UserDetails":{
+          "Title":"User Detail",
+          "Topics":"Topics",
+          "Followers":"Followers",
+          "Following":"Following",
+          "FirstName":"First Name :",
+          "LastName":"Last Name :",
+          "UserName":"User Name :",
+          "Bio":"Bio :",
+          "Email":"Email :"
+        }
+      },
+      "Header": {
+        "MyAccount": "My Account",
+        "LogOut": "Log Out"
+      },
+      "Sidebar": {
+        "1": "Dashboard",
+        "2": "User Management",
+        "3": "Topics Management",
+        "4": "Report Topics",
+        "5": "Content Management"
+      },
+      "SignIn": {
+        "Heading":"sign in",
+        "SubmitButton": "Sign In",
+        "ForgotPassword":"Forgot Password ?",
+        "Title":"Please enter your email address and password to sign in to your account.",
+        "fields": {
+          "Email": {
+            "Title": "Email",
+            "PlaceHolder": "Your Email",
+            "Validation": {
+              "Required": "Please enter email",
+              "url": "Please enter valid email"
+            }
+          },
+          "Password": {
+            "Title": "Password",
+            "PlaceHolder": "Your Password",
+            "Validation": {
+              "Required": "Please enter password",
+              "min": "Password must be 6 to 15 characters long."
+            }
+          }
+        }
+      },
+      "ForgotPassword": {
+        "Heading":"forgot password",
+        "SubmitButton": "Reset Password",
+        "Title":"Enter your registered email address, we will send verification code for resetting password.",
+        "fields": {
+          "Email": {
+            "Title": "Email",
+            "PlaceHolder": "Your Email",
+            "Validation": {
+              "Required": "Please enter email",
+              "url": "Please enter valid email"
+            }
+          }
+        }
+      },
+      "OTPVerification": {
+        "fields": {
+          "VerificationCode": {
+            "Title": "Verification Code",
+            "Validation": {
+              "Required": "Please enter Verification Code",
+              "length": "Verification Code must be exactly 6 digits"
+            }
+          }
+        }
+      },
+      "ResetPassword": {
+        "Heading":"reset password",
+        "SubmitButton": "Reset Password",
+        "Title":"Enter the Verification Code we sent to you on registered email address.",
+        "ResendCodeSecond":"Resend verification code",
+        "fields": {
+          "VerificationCode": {
+            "Title": "Verification Code",
+            "Validation": {
+              "Required": "Please enter Verification Code",
+              "length": "Verification Code must be exactly 6 digits"
+            }
+          },
+          "Password": {
+            "Title": "New Password",
+            "PlaceHolder": "New Password",
+            "Validation": {
+              "Required": "Please enter password",
+              "min": "Password must be 6 to 15 characters long."
+            }
+          },
+          "ConfirmPassword": {
+            "Title": "Confirm Password",
+            "PlaceHolder": "Confirm Password",
+            "Validation": {
+              "Required": "Please enter confirm password",
+              "min": "Password must be 6 to 15 characters long.",
+              "oneOf": "Confirm password must match with new password."
+            }
+          }
+        }
+      }
+    }, 
+    "Common": {
+      "SearchHere": "Search here",
+      "AreYouSure": "are you sure you want",
+      "TermsAndConditions": "Terms and conditions",
+      "Configuration": "Config",
+      "PrivacyPolicy": "Privacy Policy", 
+      "View": "View",
+      "Delete": "Delete",
+      "DeleteUser": "Delete This User",
+      "Save": "Save",
+      "Cancel": "Cancel",
+      "LogOut": "Log Out",
+      "NoUserData": "No Users Available",
+      "NoGoalData": "No Goals Available",
+      "NoActivityData": "No Activity Available",
+      "NoFoodCategoryData": "No Food Category Available",
+      "WantToDelete": "Are you sure you want to delete ", 
+      "WantTo": "Are you sure you want to ",
+      "Showing": "Showing", 
+      "ThisUser": "this user?", 
+      "to": "to",
+      "of": "of",
+      "entries": "entries",
+      "Loading": "Loading"
+    }
+  }
+}
